@@ -1,0 +1,12 @@
+task,accuracy
+Banknote Authentication,0.9818
+Breast Cancer,0.9649
+Credit Approval,0.8167
+Haberman's Survival,0.6612
+Iris / setosa vs versicolor,1.0000
+Iris / setosa vs virginica,1.0000
+Iris / versicolor vs virginica,0.8500
+Pima Indians Diabetes,0.7597
+Wine / 1 vs 2,1.0000
+Wine / 1 vs 3,1.0000
+Wine / 2 vs 3,1.0000
