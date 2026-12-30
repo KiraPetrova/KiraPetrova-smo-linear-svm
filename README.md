@@ -1,5 +1,7 @@
 # A linear SVM from scratch
 
+[Coursework report in English (PDF)](docs/report-en.pdf)
+
 I implemented sequential minimal optimisation (SMO) in NumPy for my Numerical Methods coursework. The solver trains a soft-margin classifier by updating two coefficients at a time. [Read the implementation](smo.py) or [follow one update mathematically](docs/method.md).
 
 **How much does the choice of classes matter?** On Iris, a linear boundary separated setosa from either of the other species on every test example. For versicolor versus virginica, it missed three of the twenty test examples.
